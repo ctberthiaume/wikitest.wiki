@@ -1,1 +1,1 @@
-Welcome to the wikitest wiki!
+other text
